@@ -13,6 +13,8 @@ const config: Config = {
 
   url: 'https://www.atomai.click',
   baseUrl: '/claude-code-workshop-skills/',
+  // GitHub Pages serves /a/ and 301s /a -> /a/; emit slash URLs in links, canonical and sitemap.
+  trailingSlash: true,
 
   organizationName: 'Atom-oh',
   projectName: 'claude-code-workshop-skills',
